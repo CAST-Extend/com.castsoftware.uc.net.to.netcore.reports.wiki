@@ -80,3 +80,5 @@ Extension  will work  at application level (after all analyzers)
 
 ## Version 1.0.0 Release Notes
 Initial Version
+## Version 1.0.1 Release Notes
+Added dependency to com.castsoftware.labs.dotnet.core.migration
